@@ -1,54 +1,42 @@
 # Morocco YouTube Weekly Trend Report
 
-Here’s your weekly look at YouTube trends, based on a limited sample of top-performing videos. Remember, these insights are practical observations, not guarantees.
-
 ## 1. What is dominating this week?
-
-This week’s small sample shows a diverse range of content capturing audience attention, with some clear themes:
-
-*   **Major Anticipated Releases:** The top-viewed video by a significant margin (over 19 million views) was a final trailer for a major film franchise ("Avengers: Doomsday"). This highlights the immense pull of highly anticipated, established intellectual properties.
-*   **Official Music Videos:** Two official music videos ("SHAW - PARANOÏAQUE" and "Bo9al - Over") were among the top five videos, attracting hundreds of thousands of views. This suggests a consistent appetite for new music from artists.
-*   **Episodic Series Content:** Both a trailer for episode 34 of a "Jeux de dames" series (over 500k views) and a Grand Theft Auto 6 (GTA6) gaming episode (over 57k views) indicate strong engagement with ongoing, narrative-driven series. Viewers appear to follow content that develops over time.
+This week's data shows a mix of content types capturing significant audience attention. The highest performing video was a movie trailer for a major franchise, "Star Wars: Starfighter", which garnered over 3 million views. Beyond this outlier, official music videos also performed strongly, with two releases featuring in the top 5, one attracting over 137,000 views. Gaming content, specifically an exploration within the popular mobile game Free Fire, also resonated, reaching over 161,000 views. Finally, a promotional trailer for episode 37 of a series titled "Jeux de dames" also saw high engagement.
 
 ## 2. What language and tone are audiences seeing?
-
-Based on the videos analyzed this week, the spoken language in all videos was identified as "unknown". Therefore, we cannot confidently describe the language mix being seen by audiences. Similarly, the emotional tone and language register for all analyzed videos were "unclear", so we cannot provide insights into these aspects this week.
+Based on this week's limited dataset of 5 videos, the spoken language in all analysed videos was not able to be established. Therefore, we cannot provide insights into the prevalent language mix. Similarly, the emotional tone and language register of the videos could not be determined from the available data. This means we cannot draw conclusions about typical emotional approaches or formal/informal language use this week.
 
 ## 3. What is driving engagement?
-
-Several patterns emerge that may help explain why these videos are attracting attention:
-
-*   **Anticipation for New Releases:** The most dominant factor appears to be the anticipation built around new content. This is evident with the "Avengers" film trailer, new official music releases, and new episodes within established series ("Jeux de dames", "GTA6").
-*   **Existing Fan Bases & Community Hype:** Videos associated with major franchises (like "Avengers" or "Grand Theft Auto 6") or established artists and series ("SHAW", "Bo9al", "Jeux de dames") benefit from an existing audience eager to consume and share new content. The "GTA6" video explicitly leverages association with a highly anticipated game.
-*   **Artist Collaborations:** The "SHAW - PARANOÏAQUE FT. @InkoOfficiel" music video suggests that collaborations can expand reach and attract combined fan bases.
-*   **Narrative and Drama:** The "GTA6" video's title hints at betrayal and conflict, which can be a strong hook for narrative-driven gaming content. Trailers for series also leverage anticipation for ongoing stories.
+Several patterns appear to drive engagement this week:
+*   **Anticipation for New Content:** Trailers for upcoming films or new episodes of a series, and official music video releases, attract viewers keen to see the latest content. The "Star Wars" trailer, for instance, generated over 3 million views and 137,000 likes.
+*   **Popular Franchises and Games:** Content related to established and highly popular franchises, such as Star Wars or the mobile game Free Fire, consistently draws an audience. The Free Fire video, exploring an in-game location, garnered over 161,000 views.
+*   **Curiosity and Discovery:** Videos that promise a new look or discovery within a popular context, such as exploring an "abandoned area" in a game, can spark significant viewer interest and discussion.
+*   **Music Collaborations:** The official music video featuring "IVORIAN DOLL & HIMRA" suggests that collaborations between artists can also generate high interest, attracting over 137,000 views and a notable 36,591 likes.
 
 ## 4. Content opportunities
-
-*   **Leveraging Anticipation:** Creating content around upcoming major events, games, or cultural moments that generate high public interest could be a strong strategy. This doesn't necessarily mean creating official trailers, but perhaps reaction videos, deep dives, or fan theories.
-*   **Original Music & Music Video Production:** The consistent performance of official music videos suggests a healthy audience for new musical talent and their visual representations.
-*   **Developing Episodic Series:** Building an ongoing series, whether it's narrative-driven (like gaming stories) or focused on a specific niche (like the "Jeux de dames" series), can foster a dedicated and engaged audience over time. The "Jeux de dames" series trailer alone achieved over 500k views for episode 34, indicating long-term success for this format.
-*   **Collaborations:** Partnering with other creators or artists can amplify reach and introduce your content to new audiences.
+Given the trends observed this week, several content types show potential for Moroccan creators:
+*   **Gaming explorations and secrets:** The strong performance of the Free Fire exploration video suggests a sustained interest in discovering unique aspects or secrets within popular mobile games.
+*   **New music releases and collaborations:** The engagement with music videos, particularly those by known artists or featuring collaborations, highlights an opportunity for creators in the music space.
+*   **Serialized content previews:** Trailers for ongoing series indicate that audiences enjoy following consistent content formats, even for niche topics like board games. This could apply to any educational, entertainment, or lifestyle series.
+*   **"First-look" or "What's Next" content:** While creating movie trailers is specific, the success of the Star Wars trailer shows how much audiences engage with anticipatory content related to popular culture. Creators could adapt this to their own niches, offering sneak peeks of upcoming projects or series.
 
 ## 5. What should a Moroccan creator make this week?
+Here are 2 to 3 concrete content recommendations:
 
-Here are 2-3 concrete content recommendations based on this week's data:
+1.  **Topic/Format:** Deep dive or exploration of popular mobile game features or secrets.
+    *   **Suggested Language/Register:** Given the Arabic title of the top-performing Free Fire video, consider using Moroccan Arabic (Darija) in a casual and engaging register, focusing on community discussion.
+    *   **Creator Angle:** "Hidden spots in [Popular Mobile Game]" or "What happens if you try this glitch in [Game Name]?" – create content that explores a lesser-known area, a new update, or a unique challenge within a mobile game popular in Morocco (e.g., Free Fire, PUBG Mobile).
+    *   **Why it is relevant this week:** The video "منطقة مهجورة في فري فاير !!" performed well (over 161,000 views), showing high engagement with this type of gaming content.
 
-1.  **Topic/Format:** An official music video or a "behind-the-scenes" collaboration video with another Moroccan artist.
-    *   **Suggested language/register:** Given the "unknown" language data, consider using Moroccan Darija, French, or even English lyrics depending on your target audience and musical genre.
-    *   **Creator angle:** Release new original music with a professionally shot video, or document the creative process of collaborating with another local talent. Focus on sharing the new work with your audience and leveraging the combined reach of collaborators.
-    *   **Why it is relevant this week:** Two of the top five videos were official music videos, and one highlighted an artist collaboration, showing strong audience interest in new music and joint projects.
+2.  **Topic/Format:** Original music release, official music video, or a prominent collaboration.
+    *   **Suggested Language/Register:** Use a language appropriate for your target music audience (e.g., Arabic, Amazigh, French, or a mix common in Moroccan music) in an energetic and authentic register suitable for music content.
+    *   **Creator Angle:** Announce an "Official Music Video" for your new track, or collaborate with another Moroccan artist on a cover or original song. Focus on high-quality production and strong visual appeal.
+    *   **Why it is relevant this week:** Two music videos were in the top 5, with "IVORIAN DOLL & HIMRA - ÇA MOUSSE" attracting over 137,000 views and "Namouss - AYAZIM - ⴰⵢⴻⵣⵣⵉⵎ" garnering 27,000 views, indicating strong viewer interest in new music.
 
-2.  **Topic/Format:** Start or continue an episodic series focused on a specific game, hobby, or a local cultural niche. For instance, a weekly series analyzing popular board games, exploring Moroccan history through a game, or a narrative-driven gameplay series.
-    *   **Suggested language/register:** Moroccan Darija for local appeal and accessibility, or French if your niche appeals to a francophone audience.
-    *   **Creator angle:** Develop an ongoing storyline or deep dive into a specific niche, using episode numbers and clear titles to build anticipation for each new installment. Emphasize consistency in your release schedule.
-    *   **Why it is relevant this week:** The "Jeux de dames" (Episode 34 trailer) and "GTA6" (Episode 10) videos demonstrate that long-running, episodic content successfully builds and retains an audience, generating significant views for later episodes.
-
-3.  **Topic/Format:** Preview, reaction, or narrative content built around a highly anticipated upcoming game or a major pop culture moment.
-    *   **Suggested language/register:** Moroccan Darija, French, or a mix, depending on the specific game/event and your intended audience.
-    *   **Creator angle:** Leverage the existing buzz around a major unreleased game or upcoming cultural event. Create engaging content that either predicts outcomes, reacts to news/trailers, or builds a creative narrative around the anticipation, similar to the dramatic 'GTA6' episode.
-    *   **Why it is relevant this week:** The "Avengers" trailer, despite being a major studio release, shows the power of anticipation. The "GTA6" video illustrates how even independent creators can tap into the hype around a major game franchise with narrative-driven content, attracting a specific gaming community.
+3.  **Topic/Format:** Teaser or "What's Next" for a mini-series or ongoing educational/entertainment show.
+    *   **Suggested Language/Register:** Use Moroccan Arabic (Darija) or Classical Arabic, maintaining a clear, informative, yet exciting tone, similar to a TV series trailer.
+    *   **Creator Angle:** Create a short, engaging trailer for your next episode or season of a recurring series (e.g., a cooking competition, cultural explorations, DIY projects, or local history segment). Highlight what viewers can eagerly anticipate.
+    *   **Why it is relevant this week:** The "Série - Jeux de dames - Episode 37 - Bande annonce" video gained over 447,000 views, showing that audiences respond very well to trailers for ongoing series, suggesting sustained engagement with serialized content.
 
 ## 6. Data caution
-
-This report is based on a very limited sample of only 5 videos. The average view count (4,185,083) is heavily skewed by one outlier video ("Avengers: Doomsday" trailer) with over 19 million views; the median view count (503,251) is a more representative figure for the other videos in this sample. Additionally, the language for all analyzed videos was identified as "unknown," and the emotional tone and language register were "unclear," limiting our insights in these areas. Therefore, these observations should be considered directional rather than conclusive.
+This report is based on a very small sample of only 5 YouTube videos. This means the observed trends might not fully represent the wider Moroccan YouTube landscape or capture all relevant content types. Additionally, the spoken language in all analysed videos was "unknown," and the emotional tone and language register were "unclear" for all, significantly limiting our ability to provide detailed insights in these areas. While the findings offer some practical insights, they should be interpreted with these limitations in mind.
