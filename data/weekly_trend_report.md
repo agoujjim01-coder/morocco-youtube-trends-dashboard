@@ -1,29 +1,31 @@
 # Morocco YouTube Weekly Trend Report
 
 ## 1. What is dominating this week?
-Based on the 5 analyzed videos, the top-performing content spans international movie trailers, official music videos, television series trailers, gaming challenges, and creator-focused content. Numerically, international entertainment drives the highest view counts in the dataset, led by the "Spider-Man: Beyond the Spider-Verse" trailer with 8,864,653 views. Music is also prominent, with the Douzi official music video ("Khalastha Ghalya") drawing 836,583 views. Local and personal content—such as a TV series trailer ("Jeux de dames"), a gaming challenge against a younger brother, and an Ilyas Elmaliki upload—make up the rest of the sample.
+Based on the five videos in this week's sample, the top-performing content is divided into official entertainment trailers and music releases. Major global intellectual property trailers—specifically *The Lord of the Rings: The Hunt for Gollum* (8,115,671 views) and *Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2* (3,190,675 views)—pulled in the highest view counts in the dataset. Additionally, music collaborations featuring Moroccan artists (such as Zouhair Bahaoui and Rym Fikri) and gaming currency content (Free Fire diamonds) appear in the sample.
 
 ## 2. What language and tone are audiences seeing?
-The dataset classifies the spoken language for all 5 videos as "unknown" (though titles feature English, French, and Arabic script). The structured analyses mark emotional tone, tone shift, and language register as "unclear" for almost all entries, except for the Spider-Man trailer which targets fans of the franchise. Because the evidence is weak and specific linguistic and tonal traits were not established by the data, no broader claims can be made about the language or tone audiences are seeing this week.
+The language distribution for all five videos in the dataset is listed as "unknown" (spoken language was not established). Furthermore, the structural analysis marks emotional tones, tone shifts, and language registers as "unclear" for nearly all entries. Therefore, we cannot reliably describe the specific language mix or audience tone from this week's data.
 
 ## 3. What is driving engagement?
-Engagement varies wildly across the sample, and the exact drivers are mostly unclear due to limited metadata. However, the data shows that major global intellectual property and official media releases (like the Spider-Man trailer) pull massive view counts (8.8M views, 423k likes). In contrast, creator-specific content like "ILYAS ELMALIKI - 7 DÉCEMBRE" generated a high like-to-view ratio (4,975 likes on 21,913 views), suggesting strong loyalty or engagement from a niche audience even with lower overall viewership. We cannot claim causation for these metrics, only observe them.
+The highest-viewed videos in the sample are official teaser trailers for major global franchises (*The Lord of the Rings* and *Marvel*). The analysis suggests that high anticipation for major intellectual property trailers and interest in new music releases or artist collaborations generate engagement and sharing among fans. However, the exact reasons for engagement remain largely "unclear" across the broader dataset, and a title only suggests a topic rather than verifying the video's actual contents. 
 
 ## 4. Content opportunities
-The dataset shows a stark contrast between high-reach global media (trailers and music videos) and lower-reach local or personal creator content. Because language and emotional tone metrics are largely "unclear" in the dataset, there is an evident gap in verified data regarding what specific local sub-niches are performing best. However, creators have clear examples of formats present in the sample—such as gaming challenges involving family members, music releases, and episodic series trailers—that they can test.
+Because the dataset is very small (only 5 videos) and lacks detailed linguistic or emotional metrics, specific content gaps are difficult to prove with strong evidence. However, the data shows visible audience appetite across a few distinct categories: high-profile entertainment trailers, musical collaborations between known artists, and gaming-related content (specifically Free Fire). 
 
 ## 5. What should a Moroccan creator make this week?
-*   **Recommendation 1:**
-    *   **Topic or format:** Gaming challenge featuring a family member (e.g., competing against a sibling in a popular sports game like FIFA).
-    *   **Suggested language/register:** Unclear from data (use natural local dialect based on your audience).
-    *   **Creator angle:** Personal, head-to-head competition format.
-    *   **Why it is relevant this week:** Mirrors the presence of personal challenge formats ("تحدي فيفا ضد أخي صغير ريان") found in the current dataset.
+Based on the topics present in the dataset, here are 2 practical content recommendations:
 
-*   **Recommendation 2:**
-    *   **Topic or format:** Entertainment commentary or reaction surrounding major trending movie trailers or official releases.
-    *   **Suggested language/register:** Unclear from data (adapt to your viewer base).
-    *   **Creator angle:** Tapping into high-anticipation pop culture moments (similar to the high-view Spider-Man trailer in the sample).
-    *   **Why it is relevant this week:** Major franchise trailers are dominating the top view counts in the current dataset.
+* **Recommendation 1: Music Collaboration or Release Discussion**
+  * **Topic or format:** Discussion, review, or reaction regarding new music releases and artist collaborations (similar to the Zouhair Bahaoui & Rym Fikri or Cheb Jilali Boumelah x Hichem Smati releases in the dataset).
+  * **Suggested language/register:** Unclear based on current data (use local audience preferences).
+  * **Creator angle:** Focus on musical collaborations and new singles.
+  * **Why it is relevant this week:** Music releases from known artists appear multiple times in the top-performing dataset.
+
+* **Recommendation 2: Gaming Currency and Mobile Game Content**
+  * **Topic or format:** Mobile gaming content focused on in-game currencies and items (similar to the Free Fire diamonds video in the dataset).
+  * **Suggested language/register:** Unclear based on current data.
+  * **Creator angle:** Gameplay, currency purchasing guides, or community-focused gaming content tailored to Free Fire players.
+  * **Why it is relevant this week:** Gaming content centered around Free Fire in-game currency is represented in the weekly sample with notable interaction counts.
 
 ## 6. Data caution
-This report relies on a very small sample size of only 5 videos. The spoken language for all analyzed videos is marked as "unknown," and emotional tones, registers, and audience demographics are largely marked as "unclear." Furthermore, metadata and titles only suggest topics rather than verifying full video contents, and engagement numbers reflect correlation rather than proven causation.
+This report is based on a very small sample size of only 5 videos. All videos had an "unknown" language classification, and most emotional tones, registers, and shareability reasons were marked as "unclear" in the dataset. Titles indicate topics but do not verify the actual contents of the videos. Treat these insights as tentative observations rather than guaranteed formulas for success.
